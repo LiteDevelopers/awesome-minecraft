@@ -266,3 +266,4 @@ _Miscellaneous tools._
 - [PrismLauncher](https://prismlauncher.org/) - A community fork of MultiMC that includes additional features and quality of life improvements.
 - [pakkit](https://github.com/Heath123/pakkit) - A packet monitor for Minecraft written in Electron.
 - [Solar JAR Scanner](https://jarscan.jdries.nl) - Free, client-side scanner for the "Solar" JAR-injection campaign documented hitting Minecraft server networks Feb-Aug 2026; checks plugin/server JARs entirely in-browser, nothing uploaded.
+- [will-it-break](https://master5724.github.io/will-it-break/) - Checks Paper/Spigot plugin jars against the real Paper API of each version (1.20.4 to 26.4) and tells you which ones will break before you update. Runs in the browser, nothing is uploaded; also a CLI.
