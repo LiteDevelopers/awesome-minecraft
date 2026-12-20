@@ -275,3 +275,4 @@ _Miscellaneous tools._
 - [MCToolsHub](https://mctoolshub.com/) - Browser-based generators for server MOTDs, gradients, server icons, SRV records, Velocity, Geyser and Votifier configs.
 - [MC Toolbox](https://mctoolbox.net) - Free browser tools for server owners, including server.properties, plugin.yml and start script generators, a server RAM calculator and command generators.
 - [MineServe](https://github.com/devwithzachary/MineServe) - Cross-platform GPL-3.0 Minecraft server manager for Android (rootless), desktop, and Docker with built-in Web Admin and tunnels.
+- [minecraft-dot.pictures](https://www.minecraft-dot.pictures/) - Minecraft Dot is a minecraft pixel art generator. [(github.com/kult0922/minecraftDot)](https://github.com/kult0922/minecraftDot)
