@@ -266,4 +266,5 @@ _Miscellaneous tools._
 - [PrismLauncher](https://prismlauncher.org/) - A community fork of MultiMC that includes additional features and quality of life improvements.
 - [pakkit](https://github.com/Heath123/pakkit) - A packet monitor for Minecraft written in Electron.
 - [Solar JAR Scanner](https://jarscan.jdries.nl) - Free, client-side scanner for the "Solar" JAR-injection campaign documented hitting Minecraft server networks Feb-Aug 2026; checks plugin/server JARs entirely in-browser, nothing uploaded.
--  [MineServe](https://github.com/devwithzachary/MineServe) - Cross-platform GPL-3.0 Minecraft server manager for Android (rootless), desktop, and Docker with built-in Web Admin and tunnels.
+- [MC Toolbox](https://mctoolbox.net) - Free browser tools for server owners, including server.properties, plugin.yml and start script generators, a server RAM calculator and command generators.
+- [MineServe](https://github.com/devwithzachary/MineServe) - Cross-platform GPL-3.0 Minecraft server manager for Android (rootless), desktop, and Docker with built-in Web Admin and tunnels.
