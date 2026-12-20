@@ -257,6 +257,7 @@ _Minecraft server software._
 - [Folia](https://github.com/PaperMC/Folia) - Fork of Paper which adds regionised multithreading to the dedicated server.
 - [Cuberite](https://github.com/cuberite/cuberite) - A lightweight, fast and extensible game server for Minecraft.
 - [Purpur](https://purpurmc.org/) - A replacement for Paper with more configurability.
+- [Falcon](https://github.com/Falcon-MC/Falcon) - Server software for Minecraft: Bedrock Edition written from scratch in C++17, aiming for vanilla parity.
 
 ## Tools
 _Miscellaneous tools._
@@ -267,3 +268,7 @@ _Miscellaneous tools._
 - [pakkit](https://github.com/Heath123/pakkit) - A packet monitor for Minecraft written in Electron.
 - [Solar JAR Scanner](https://jarscan.jdries.nl) - Free, client-side scanner for the "Solar" JAR-injection campaign documented hitting Minecraft server networks Feb-Aug 2026; checks plugin/server JARs entirely in-browser, nothing uploaded.
 - [Spawnpoint](https://github.com/vayungodara/spawnpoint) - A self-hosted panel for modded Fabric, Forge and NeoForge servers that tests mod changes on a copy of the server before they go live (alpha).
+- [server.properties Generator](https://ventrohosting.github.io/minecraft-server-properties-generator) - Generate a server.properties file in the browser (MOTD, game mode, difficulty, view/simulation distance, whitelist and more) with correct \uXXXX escaping.
+- [MCToolsHub](https://mctoolshub.com/) - Browser-based generators for server MOTDs, gradients, server icons, SRV records, Velocity, Geyser and Votifier configs.
+- [MC Toolbox](https://mctoolbox.net) - Free browser tools for server owners, including server.properties, plugin.yml and start script generators, a server RAM calculator and command generators.
+- [MineServe](https://github.com/devwithzachary/MineServe) - Cross-platform GPL-3.0 Minecraft server manager for Android (rootless), desktop, and Docker with built-in Web Admin and tunnels.
