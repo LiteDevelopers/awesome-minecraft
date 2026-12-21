@@ -266,6 +266,7 @@ _Miscellaneous tools._
 - [EnchantCalc](https://enchantcalc.com) - Free enchantment order and anvil cost calculator for Java and Bedrock, with XP and Nether portal calculators and a "Too Expensive!" fix guide.
 - [MultiMC](https://multimc.org/) - MultiMC is a custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once.
 - [PrismLauncher](https://prismlauncher.org/) - A community fork of MultiMC that includes additional features and quality of life improvements.
+- [Minecraft-Youtube-Follower](https://github.com/GeiserX/Minecraft-Youtube-Follower) - A Docker-based system for 24/7 automated Minecraft server streaming with a Mineflayer spectator bot that follows players with a smart third-person camera.
 - [pakkit](https://github.com/Heath123/pakkit) - A packet monitor for Minecraft written in Electron.
 - [Solar JAR Scanner](https://jarscan.jdries.nl) - Free, client-side scanner for the "Solar" JAR-injection campaign documented hitting Minecraft server networks Feb-Aug 2026; checks plugin/server JARs entirely in-browser, nothing uploaded.
 - [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitor with a Minecraft server check (Java and Bedrock) that alerts on downtime or player count, via Discord, Slack and more.
