@@ -276,3 +276,4 @@ _Miscellaneous tools._
 - [MC Toolbox](https://mctoolbox.net) - Free browser tools for server owners, including server.properties, plugin.yml and start script generators, a server RAM calculator and command generators.
 - [MineServe](https://github.com/devwithzachary/MineServe) - Cross-platform GPL-3.0 Minecraft server manager for Android (rootless), desktop, and Docker with built-in Web Admin and tunnels.
 - [minecraft-dot.pictures](https://www.minecraft-dot.pictures/) - Minecraft Dot is a minecraft pixel art generator. [(github.com/kult0922/minecraftDot)](https://github.com/kult0922/minecraftDot)
+- [Minecraft Circle Generator](https://minecraftcircle.net/) - Free browser-based circle, oval, dome, sphere, and spiral generator with thin/thick modes, coordinate tables, printable charts, and an [open Ø3-128 fit CSV](https://minecraftcircle.net/data/fit/v1.0.0/fit.csv).
