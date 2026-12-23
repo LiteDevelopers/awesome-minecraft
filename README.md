@@ -163,6 +163,7 @@ _Plugins that don't particularly fit in with any existing category._
 - [OPanel](https://github.com/opanel-mc/opanel) - A Minecraft server management panel for Paper / Folia / Leaves / Fabric / Forge / NeoForge servers.
 - [Plan](https://github.com/plan-player-analytics/Plan) - Player Analytics plugin for Minecraft Server platforms.
 - [spark](https://github.com/lucko/spark) - A performance profiling plugin based on sk89q's WarmRoast profiler.
+- [VoteBridge](https://github.com/DevKayo/VoteBridge) - Vote reward plugin with a built-in Votifier v1/v2 listener for Paper, Spigot, Folia, Velocity and BungeeCord.
 
 ### Bukkit
 
