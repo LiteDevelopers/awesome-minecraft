@@ -274,5 +274,6 @@ _Miscellaneous tools._
 - [server.properties Generator](https://ventrohosting.github.io/minecraft-server-properties-generator) - Generate a server.properties file in the browser (MOTD, game mode, difficulty, view/simulation distance, whitelist and more) with correct \uXXXX escaping.
 - [MCToolsHub](https://mctoolshub.com/) - Browser-based generators for server MOTDs, gradients, server icons, SRV records, Velocity, Geyser and Votifier configs.
 - [MC Toolbox](https://mctoolbox.net) - Free browser tools for server owners, including server.properties, plugin.yml and start script generators, a server RAM calculator and command generators.
+- [King's Domain Tools](https://kingsdomain.uk/tools/) - Free browser tools for any server: a log checker that explains crashes (the log stays in your browser), a converter for the renamed gamerules, an SRV record helper, and a page showing which server software is ready for the newest version.
 - [MineServe](https://github.com/devwithzachary/MineServe) - Cross-platform GPL-3.0 Minecraft server manager for Android (rootless), desktop, and Docker with built-in Web Admin and tunnels.
 - [minecraft-dot.pictures](https://www.minecraft-dot.pictures/) - Minecraft Dot is a minecraft pixel art generator. [(github.com/kult0922/minecraftDot)](https://github.com/kult0922/minecraftDot)
