@@ -264,6 +264,7 @@ _Miscellaneous tools._
 
 - [Blockbench](https://github.com/JannisX11/blockbench) - Blockbench is a free, modern model editor for boxy models and pixel art textures.
 - [EnchantCalc](https://enchantcalc.com) - Free enchantment order and anvil cost calculator for Java and Bedrock, with XP and Nether portal calculators and a "Too Expensive!" fix guide.
+- [ModMedic](https://github.com/JustOcar/modmedic) - Checks which mods and plugins a Minecraft update broke, and why. Runs in the browser without uploading your files, or as a command line tool. Works with Paper, Fabric, NeoForge and Forge.
 - [MultiMC](https://multimc.org/) - MultiMC is a custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once.
 - [PrismLauncher](https://prismlauncher.org/) - A community fork of MultiMC that includes additional features and quality of life improvements.
 - [pakkit](https://github.com/Heath123/pakkit) - A packet monitor for Minecraft written in Electron.
