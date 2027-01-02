@@ -276,3 +276,4 @@ _Miscellaneous tools._
 - [MC Toolbox](https://mctoolbox.net) - Free browser tools for server owners, including server.properties, plugin.yml and start script generators, a server RAM calculator and command generators.
 - [MineServe](https://github.com/devwithzachary/MineServe) - Cross-platform GPL-3.0 Minecraft server manager for Android (rootless), desktop, and Docker with built-in Web Admin and tunnels.
 - [minecraft-dot.pictures](https://www.minecraft-dot.pictures/) - Minecraft Dot is a minecraft pixel art generator. [(github.com/kult0922/minecraftDot)](https://github.com/kult0922/minecraftDot)
+- [BlockArtLab](https://blockartlab.com) - Browser-local Minecraft creative toolkit: photo-to-pixel-art blueprints (PNG/PDF/CSV/.litematic), Circle/Dome generator, 1.21 Banner & Armor Trim makers, Litematica material list extractor, and Server MOTD generator.
