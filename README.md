@@ -228,6 +228,7 @@ _Resources for Minecraft performance tuning._
 - [Aikar's Flags](https://aikar.co/2018/07/02/tuning-the-jvm-g1gc-garbage-collector-flags-for-minecraft/) - G1GC Garbage Collector Flags for Minecraft.
 - [Krusic22's Flags](https://krusic22.com/2020/03/25/higher-performance-crafting-using-jdk11-and-zgc/) - Optimized JDK11+ & ZGC flags for Minecraft servers.
 - [flags.sh](https://flags.sh/) - A simple script generator to start your Minecraft servers with optimal flags.
+- [CoopRank Minecraft Flags Generator](https://cooprank.com/en/tools/minecraft-flags-generator) - Free zero-login Java 21 G1GC, Generational ZGC, and Aikar's Flags startup script generator with Linux/Windows scripts and RAM headroom presets for Paper, Purpur, Fabric, and NeoForge modpacks.
 
 ## Protocol
 - [wiki.vg_(minecraft.wiki)](https://minecraft.wiki/w/Minecraft_Wiki:Projects/wiki.vg_merge/Main_Page) - Wiki.vg has documented the whole minecraft protocol for java and bedrock edition. _(moved to minecraft.wiki)_
